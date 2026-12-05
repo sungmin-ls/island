@@ -7,3 +7,4 @@ game-intro/**
 !game-intro/*.py
 *.log
 *.png
+.wbapp_*.genie
