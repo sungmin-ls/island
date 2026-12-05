@@ -1,0 +1,9 @@
+.workbuddy/
+_backup/
+site/
+*.zip
+game-intro/**
+!game-intro/*.cjs
+!game-intro/*.py
+*.log
+*.png
