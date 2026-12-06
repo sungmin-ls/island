@@ -8,3 +8,5 @@ game-intro/**
 *.log
 *.png
 .wbapp_*.genie
+_preview/
+*.bak
